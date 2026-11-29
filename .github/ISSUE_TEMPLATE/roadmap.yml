@@ -92,6 +92,10 @@ body:
         - Themerr/Themerr
         - Themerr/Themerr.github.io
         - Themerr/ThemerrDB
+        - XbFoundry/.github
+        - XbFoundry/extract-xiso
+        - XbFoundry/nxdk
+        - XbFoundry/NXDK-packages
   - type: dropdown
     id: stack
     attributes:
