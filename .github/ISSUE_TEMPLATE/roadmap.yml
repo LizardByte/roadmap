@@ -94,8 +94,8 @@ body:
         - Themerr/ThemerrDB
         - XbFoundry/.github
         - XbFoundry/extract-xiso
-        - XbFoundry/nxdk
         - XbFoundry/NXDK-packages
+        - XbFoundry/xbdk
   - type: dropdown
     id: stack
     attributes:
