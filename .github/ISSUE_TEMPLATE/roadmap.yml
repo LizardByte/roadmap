@@ -52,7 +52,6 @@ body:
         - LizardByte/.github
         - LizardByte/actions
         - LizardByte/app-directory
-        - LizardByte/beautiful-jekyll-next
         - LizardByte/build-deps
         - LizardByte/community
         - LizardByte/contribkit
